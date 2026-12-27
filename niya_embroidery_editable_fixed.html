@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIYA EMBROIDERY | Handmade with Love</title>
+<style>
+:root{--ink:#30251f;--muted:#78685e;--cream:#fbf7f1;--paper:#fffdf9;--rose:#b97870;--line:#eadfd5;--sage:#7e8972}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.top{padding:14px 5%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#fffdf9;position:sticky;top:0;z-index:5}.brand{font-size:22px;letter-spacing:3px;font-weight:bold}.tag{font-size:12px;color:var(--muted);letter-spacing:1px;margin-top:4px}.nav{display:flex;gap:18px;align-items:center}.nav a,.nav button{color:var(--ink);text-decoration:none;font:14px Arial;background:none;border:0}.hero{padding:70px 7% 62px;text-align:center;background:linear-gradient(120deg,#f4e9df,#fbf7f1 55%,#eee8df)}.eyebrow{letter-spacing:3px;text-transform:uppercase;color:var(--rose);font:11px Arial}.hero h1{font-size:clamp(38px,7vw,70px);font-weight:normal;margin:16px 0 10px}.hero p{color:var(--muted);font-size:18px}.btn{border:0;border-radius:2px;padding:13px 20px;background:var(--ink);color:white;display:inline-block;text-decoration:none;font:13px Arial;letter-spacing:.5px}.btn.alt{background:var(--rose)}.section{padding:48px 6%;max-width:1200px;margin:auto}.section h2{text-align:center;font-size:32px;font-weight:normal;margin:0 0 10px}.sub{text-align:center;color:var(--muted);margin:0 0 28px;font:14px Arial}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{background:var(--paper);padding:25px;border:1px solid var(--line);text-align:center}.service b{display:block;font-size:19px;margin:10px}.service p{font:14px/1.6 Arial;color:var(--muted)}.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.product{background:var(--paper);border:1px solid var(--line)}.product img{width:100%;height:230px;object-fit:cover;background:#eee4da;display:block}.product .info{padding:16px}.product h3{font-weight:normal;margin:0 0 7px;font-size:20px}.product p{font:13px/1.5 Arial;color:var(--muted);min-height:36px}.price{font: bold 15px Arial}.actions{display:flex;gap:8px;margin-top:13px}.actions .btn{flex:1;text-align:center;padding:10px 8px}.how{background:#efe7de}.how ol{max-width:650px;margin:25px auto;font:15px/1.9 Arial;color:var(--muted)}footer{text-align:center;padding:35px 15px;background:#30251f;color:#fff7ef;font:13px Arial}footer button{color:#fff;background:none;border:0;text-decoration:underline}.admin{display:none;position:fixed;inset:0;background:#0008;z-index:10;overflow:auto;padding:20px}.panel{max-width:850px;margin:20px auto;background:var(--paper);padding:24px;border-radius:6px}.panelhead{display:flex;justify-content:space-between;align-items:center}.panel h2{font-weight:normal}.close{border:0;background:none;font-size:25px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px;font:13px Arial;color:var(--muted)}.field input,.field textarea,.field select{padding:11px;border:1px solid var(--line);background:white;color:var(--ink);width:100%;border-radius:2px}.field textarea{min-height:70px}.wide{grid-column:1/-1}.adminlist{margin-top:25px;border-top:1px solid var(--line)}.adminitem{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font:14px Arial}.adminitem button{border:1px solid var(--line);background:white;padding:7px 10px}.hint{font:12px/1.5 Arial;color:var(--muted);background:#f4eee7;padding:12px;margin:15px 0}.hidden{display:none!important}
+@media(max-width:650px){.nav{gap:10px}.nav a{display:none}.services{grid-template-columns:1fr}.hero{padding:55px 6%}.formgrid{grid-template-columns:1fr}.wide{grid-column:auto}.brand{font-size:18px}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div><div class="brand">NIYA EMBROIDERY</div><div class="tag">HANDMADE WITH LOVE</div></div>
+ <nav class="nav"><a href="#collections">Collections</a><a href="#how">How to order</a><button onclick="openAdmin()">Owner 🤍</button></nav>
+</header>
+<section class="hero">
+ <div class="eyebrow">Thoughtfully stitched • Made by hand</div>
+ <h1>Every stitch tells<br>your story.</h1>
+ <p>Handmade embroidery for shirts, tops and your own special ideas.</p>
+ <a class="btn alt" href="#collections">EXPLORE OUR WORK</a>
+</section>
+<section class="section">
+ <h2>Made your way</h2><p class="sub">Choose the service that suits you.</p>
+ <div class="services">
+  <div class="service"><div>🪡</div><b>Bring Your Own Shirt</b><p>Give us your shirt or top. We will hand-embroider your chosen design.</p></div>
+  <div class="service"><div>👕</div><b>Shirt + Embroidery</b><p>Choose a shirt through us and we will arrange it and add your embroidery.</p></div>
+  <div class="service"><div>🌿</div><b>Custom Designs</b><p>Share your idea, name or reference. We will discuss a handmade design with you.</p></div>
+ </div>
+</section>
+<section class="section" id="collections">
+ <h2>Our Handmade Collection</h2><p class="sub">A little detail, made with care.</p>
+ <div class="products" id="products"></div>
+</section>
+<section class="section how" id="how">
+ <h2>How to order</h2><p class="sub">Simple, personal and made with care.</p>
+ <ol><li>Choose a design or tell us your custom idea.</li><li>Tell us whether you are providing your own garment or need us to arrange one.</li><li>We will confirm the design, price and delivery details with you.</li><li>Your handmade piece is prepared with care.</li></ol>
+ <div style="text-align:center"><a class="btn" id="contactBtn" href="#">MESSAGE US TO ORDER</a></div>
+</section>
+<footer>NIYA EMBROIDERY · Handmade with Love<br><span id="footerInsta">Custom handmade embroidery</span><br><button onclick="openAdmin()">Owner access</button></footer>
+
+<div class="admin" id="admin">
+ <div class="panel">
+  <div class="panelhead"><div><div class="eyebrow">NIYA EMBROIDERY</div><h2>Owner Dashboard 🤍</h2></div><button class="close" onclick="closeAdmin()">×</button></div>
+  <div id="loginBox">
+   <p>Enter your owner password to manage your website on this device.</p>
+   <div class="field"><label>Owner password</label><input id="pass" type="password" placeholder="Enter password"></div>
+   <p class="hint" id="firstHint">First time here? Choose a password and tap “Create owner access”. Keep it private.</p>
+   <button class="btn" id="loginBtn" onclick="login()">Continue</button>
+  </div>
+  <div id="dashboard" class="hidden">
+   <p class="hint">Changes are saved in this browser on this device. Add your WhatsApp number below (India: 91 followed by your 10-digit number) so Enquire opens a WhatsApp chat. Changes are saved only in this browser on this device.</p>
+   <h3 style="font-weight:normal">Add / edit a design</h3>
+   <div class="formgrid">
+    <div class="field"><label>Design name</label><input id="pname" placeholder="e.g. Floral shirt embroidery"></div>
+    <div class="field"><label>Collection</label><select id="pcat"><option>Men's</option><option>Women's</option><option>Custom</option></select></div>
+    <div class="field"><label>Price (₹)</label><input id="pprice" type="number" min="0" placeholder="e.g. 499"></div>
+    <div class="field"><label>Product photo</label><input id="pimage" type="file" accept="image/*"></div>
+    <div class="field wide"><label>Description</label><textarea id="pdesc" placeholder="Describe the handmade embroidery..."></textarea></div>
+   </div>
+   <div style="display:flex;gap:9px;margin-top:14px"><button class="btn" onclick="saveProduct()">Save design</button><button class="btn" style="background:#8a8179" onclick="resetForm()">Clear</button></div>
+   <div class="adminlist"><h3 style="font-weight:normal">Your designs</h3><div id="adminProducts"></div></div>
+   <h3 style="font-weight:normal;margin-top:28px">Contact details</h3>
+   <div class="formgrid">
+    <div class="field"><label>WhatsApp number (with country code, digits only)</label><input id="phone" placeholder="91XXXXXXXXXX"></div>
+    <div class="field"><label>Instagram username</label><input id="insta" placeholder="niya_embroidery_"></div>
+   </div>
+   <button class="btn" style="margin-top:13px" onclick="saveContact()">Save contact details</button>
+   <p style="margin-top:25px"><button onclick="logout()" style="border:0;background:none;text-decoration:underline">Log out</button></p>
+  </div>
+ </div>
+</div>
+<script>
+const KEY='niya_products_v1', PASS='niya_owner_pass_v1', CONTACT='niya_contact_v1';
+let editing=null, imageData='';
+const sample=[
+ {id:1,name:"Handmade floral embroidery",cat:"Women's",price:"",desc:"A delicate handmade design. Message us for a custom quote.",img:""},
+ {id:2,name:"Custom shirt embroidery",cat:"Men's",price:"",desc:"Bring your own shirt or ask us to arrange one.",img:""}
+];
+function getProducts(){try{return JSON.parse(localStorage.getItem(KEY))||sample}catch(e){return sample}}
+function render(){
+ const list=getProducts(), root=document.getElementById('products');
+ root.innerHTML=list.length?list.map(p=>`<article class="product"><img src="${p.img||placeholder()}" alt="Embroidery design"><div class="info"><div class="eyebrow">${esc(p.cat)}</div><h3>${esc(p.name)}</h3><p>${esc(p.desc||'Handmade with care.')}</p><div class="price">${p.price?'₹'+esc(p.price):'Price on request'}</div><div class="actions"><a class="btn alt" href="${orderLink(p)}">Enquire</a></div></div></article>`).join(''):'<p class="sub">Our designs will appear here soon. Check back for handmade creations.</p>';
+ renderAdmin();
+}
+function placeholder(){return 'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420"><rect width="100%" height="100%" fill="#eee4da"/><text x="50%" y="48%" text-anchor="middle" font-family="Georgia" font-size="30" fill="#8d7568">NIYA</text><text x="50%" y="60%" text-anchor="middle" font-family="Arial" font-size="16" fill="#8d7568">HANDMADE EMBROIDERY</text></svg>')}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function contact(){try{return JSON.parse(localStorage.getItem(CONTACT))||{phone:'',insta:'niya_embroidery_'}}catch(e){return {phone:'',insta:'niya_embroidery_'}}}
+function orderLink(p){let c=contact(),msg=encodeURIComponent('Hello NIYA EMBROIDERY! I am interested in: '+p.name+'. Please share details.');return c.phone?'https://wa.me/'+c.phone+'?text='+msg:'https://www.instagram.com/'+(c.insta||'niya_embroidery_')+'/'}
+function refreshContact(){let c=contact();document.getElementById('contactBtn').href=c.phone?'https://wa.me/'+c.phone+'?text='+encodeURIComponent('Hello NIYA EMBROIDERY! I would like to place an order.'):'https://www.instagram.com/'+(c.insta||'niya_embroidery_')+'/';document.getElementById('footerInsta').textContent=c.insta?'Instagram: @'+c.insta:'Custom handmade embroidery'}
+function openAdmin(){document.getElementById('admin').style.display='block';document.getElementById('pass').value='';document.getElementById('loginBox').classList.remove('hidden');document.getElementById('dashboard').classList.add('hidden');document.getElementById('firstHint').style.display=localStorage.getItem(PASS)?'none':'block';document.getElementById('loginBtn').textContent=localStorage.getItem(PASS)?'Log in':'Create owner access'}
+function closeAdmin(){document.getElementById('admin').style.display='none'}
+function login(){let v=document.getElementById('pass').value;if(!v){alert('Enter a password first.');return}let old=localStorage.getItem(PASS);if(!old){localStorage.setItem(PASS,v)}else if(old!==v){alert('Incorrect password.');return}document.getElementById('loginBox').classList.add('hidden');document.getElementById('dashboard').classList.remove('hidden');let c=contact();document.getElementById('phone').value=c.phone;document.getElementById('insta').value=c.insta;renderAdmin()}
+function logout(){document.getElementById('dashboard').classList.add('hidden');document.getElementById('loginBox').classList.remove('hidden');document.getElementById('pass').value=''}
+function resetForm(){editing=null;imageData='';['pname','pprice','pdesc'].forEach(id=>document.getElementById(id).value='');document.getElementById('pcat').value="Men's";document.getElementById('pimage').value=''}
+document.getElementById('pimage').addEventListener('change',e=>{let f=e.target.files[0];if(!f)return;if(f.size>1500000){alert('Please choose an image under 1.5 MB.');e.target.value='';return}let r=new FileReader();r.onload=()=>imageData=r.result;r.readAsDataURL(f)});
+function saveProduct(){let name=document.getElementById('pname').value.trim();if(!name){alert('Please enter a design name.');return}let arr=getProducts(),old=arr.find(x=>x.id===editing);let p={id:editing||Date.now(),name,cat:document.getElementById('pcat').value,price:document.getElementById('pprice').value,desc:document.getElementById('pdesc').value,img:imageData||(old&&old.img)||''};if(editing)arr=arr.map(x=>x.id===editing?p:x);else arr.unshift(p);try{localStorage.setItem(KEY,JSON.stringify(arr));resetForm();render()}catch(e){alert('Browser storage is full. Try a smaller photo.');}}
+function editProduct(id){let p=getProducts().find(x=>x.id===id);if(!p)return;editing=id;imageData='';document.getElementById('pname').value=p.name;document.getElementById('pcat').value=p.cat;document.getElementById('pprice').value=p.price;document.getElementById('pdesc').value=p.desc;document.getElementById('pimage').value='';document.getElementById('pname').scrollIntoView({behavior:'smooth',block:'center'})}
+function deleteProduct(id){if(!confirm('Delete this design?'))return;localStorage.setItem(KEY,JSON.stringify(getProducts().filter(x=>x.id!==id)));render()}
+function renderAdmin(){let el=document.getElementById('adminProducts');if(!el)return;let a=getProducts();el.innerHTML=a.length?a.map(p=>`<div class="adminitem"><span><b>${esc(p.name)}</b><br><small>${esc(p.cat)} · ${p.price?'₹'+esc(p.price):'Price on request'}</small></span><span><button onclick="editProduct(${p.id})">Edit</button> <button onclick="deleteProduct(${p.id})">Delete</button></span></div>`).join(''):'<p>No designs added yet.</p>'}
+function saveContact(){let phone=document.getElementById('phone').value.replace(/\D/g,''),insta=document.getElementById('insta').value.trim().replace(/^@/,'');localStorage.setItem(CONTACT,JSON.stringify({phone,insta}));refreshContact();render();alert('Contact details saved on this device.')}
+render();refreshContact();
+</script>
+</body></html>
